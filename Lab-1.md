@@ -41,3 +41,13 @@ To measure the resistors and capacitors, the assembly was fairly simple. The res
 
 
 **Discussion**
+
+Q1: The instruments generally agree with each other, and there are only slight differences in the measurements. The only exception is with the 100mF Capacitor. These differences can be attributed to human error in holding position and also the fact that the multimeter had such long leads which can increase resistance as well as creating capacitance.
+
+Q2: The instruments don't exactly agree with each other. They differ by a few tenths of a volt. The dial by which the voltages are set is not very precise so there is room for error. However, the 5V port remains constant.
+
+Q3: There is slight variation in the amplitude measurements. The multimeter readings are the furthest from the others, differing by a few tenths of a volt. This can be due to human error when placing the leads. It can be assumed that the measurement tool on the oscilloscope can is the most accurate because of the lack of human involvement. The frequency readings all remained fairly similar, except for the counting squares method, which is based on assumptions and difficult to be precise.
+
+Overall, the instruments give similar readings in each scenario. Human error and precision of the tools both play an important role in getting the right type of reading. The lab helped us gain this information and what to expect when using these tools. It will be crucial in future labs and in project design.
+
+
