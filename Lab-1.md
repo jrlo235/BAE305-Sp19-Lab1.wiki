@@ -38,7 +38,7 @@ To measure the resistors and capacitors, the assembly was fairly simple. The res
 
 **Results**
 
-
+![bae305_lab1 1](https://user-images.githubusercontent.com/46796759/51646244-c502a480-1f45-11e9-952d-bd74919affee.JPG)
 
 **Discussion**
 
