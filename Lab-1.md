@@ -38,7 +38,7 @@ To measure the resistors and capacitors, the assembly was fairly simple. The res
 
 **Results**
 
-
+![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi7lMzfjoXgAhWjrIMKHbatDycQjRx6BAgBEAU&url=https%3A%2F%2Fwww.wikihow.com%2FGet-the-URL-for-Pictures&psig=AOvVaw1eIlYbjuw3A6dtdw2OQyhZ&ust=1548374526843181)
 
 **Discussion**
 
