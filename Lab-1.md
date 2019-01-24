@@ -40,6 +40,12 @@ To measure the resistors and capacitors, the assembly was fairly simple. The res
 
 ![bae305_lab1 1](https://user-images.githubusercontent.com/46796759/51646244-c502a480-1f45-11e9-952d-bd74919affee.JPG)
 
+![bae305_lab1 2](https://user-images.githubusercontent.com/46796759/51646294-fc715100-1f45-11e9-93c4-211ff143db5f.JPG)
+
+![bae305_lab1 3](https://user-images.githubusercontent.com/46796759/51646313-0e52f400-1f46-11e9-82c3-13aed149e2d2.JPG)
+
+![bae305_lab1 4](https://user-images.githubusercontent.com/46796759/51646340-26c30e80-1f46-11e9-9573-7e4a38ca3d39.JPG)
+
 **Discussion**
 
 Q1: The instruments generally agree with each other, and there are only slight differences in the measurements. The only exception is with the 100mF Capacitor. These differences can be attributed to human error in holding position and also the fact that the multimeter had such long leads which can increase resistance as well as creating capacitance.
