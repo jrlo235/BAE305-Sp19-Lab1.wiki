@@ -38,21 +38,28 @@ By: Jared Looney
 ![img_0594](https://user-images.githubusercontent.com/46796759/51944376-e05c2c80-23e9-11e9-9c60-35abe8778a89.JPG)
 12. Stick the half breadboard to the top of the chassis, along with the RedBoard.
 13. Using jumper wires follower the pin out below, making sure to connect all components to the ground rail and 5V rail.
-
+![bae305_lab2 4](https://user-images.githubusercontent.com/46796759/51944711-c1aa6580-23ea-11e9-83b1-4425daf9f2a6.JPG)
 14. The final product should look like the image below. Plug battery case into power supply stick and turn on for testing.
-
+![img_0595](https://user-images.githubusercontent.com/46796759/51944720-c838dd00-23ea-11e9-8b3c-52fd4edf93c5.JPG)
 
 **Test Equipment**
 
-* 
+* PC with Arduino code
+* Line of tape on the ground
 
 **Test Procedures**
 
-1. 
+1. Power on the robot and connect PC to the RedBoard.
+2. Place robot on the ground in front of the tape line.
+3. Execute code.
+4. Make sure each wheel is turning properly.
 
 **Results**
 
-
+Upon initial testing, we discovered our wheels were not spinning at all. After examining the breadboard, we found the the ground wires from each of the motors had come loose. We resolved the wiring issue and tested again. This time the test went smoothly and the robot followed the line as it should.
 
 **Discussion**
 
+This lab was a good introduction to microcircuit construction. The basic principles of soldering were applied when attaching the header pins to the power supply stick. The terminology was also useful to get familiarized with. The ability to read a pin out is another useful skill that was learned, as well. Also, troubleshooting was learned when the initial testing did not work. This skill can be applied to all projects.
+
+Overall, the assembly and testing supplied fundamental skills needed for future labs. 
