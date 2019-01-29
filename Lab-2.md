@@ -40,6 +40,7 @@ By: Jared Looney
 13. Using jumper wires follower the pin out below, making sure to connect all components to the ground rail and 5V rail.
 ![bae305_lab2 4](https://user-images.githubusercontent.com/46796759/51944711-c1aa6580-23ea-11e9-83b1-4425daf9f2a6.JPG)
 14. The final product should look like the image below. Plug battery case into power supply stick and turn on for testing.
+
 ![img_0595](https://user-images.githubusercontent.com/46796759/51944720-c838dd00-23ea-11e9-8b3c-52fd4edf93c5.JPG)
 
 **Test Equipment**
