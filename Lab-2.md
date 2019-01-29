@@ -9,24 +9,29 @@ By: Jared Looney
 **Materials**
 
 * 2 Rubber Wheels
-* SparkFun Chasis
+* SparkFun Chassis
 * 2 Gearmotors
 * Half Breadboard
 * Breadboard power supply stick
 * SparkFun Motor Driver
 * 2 Line Follower Sensors
 * SparkFun RedBoard
+* 4 AA batteries
 * Various jumper wires
 
 **Assembly Procedures**
 
-1. Attach front and rear motor mounts to each motor. Mount motor assemblies to the bottom portion of chasis.
+1. Attach front and rear motor mounts to each motor. Mount motor assemblies to the bottom portion of chassis.
 ![bae305_lab2 1](https://user-images.githubusercontent.com/46796759/51942841-08e22780-23e6-11e9-9c2b-e3f225c37ff5.png)
 2. Attach a wheel to each motor,
 3. Place each line follower sensor on a square peg on the line follower mount.
 4. Place the mount plate on top and connect a jumper wire to each of the 3 pins of the sensor.
+![bae305_lab2 2](https://user-images.githubusercontent.com/46796759/51943370-4b583400-23e7-11e9-8711-862c2c2fa26f.png)
+5. Attach this line follower assembly to the front, rectangular slot on the bottom piece of the chassis.
+6. Place all four batteries in the battery case and mount to the bottom of the chassis.
+7. Attach the nub caster to the bottom of the chassis, as well as the four side struts.
+8. Obtain the top chassis plate and pull all wires through. Then align with the side struts.
 
-5. Attach this line follower assembly to the front, rectangular slot on the bottom piece of the chasis.
 
 **Test Equipment**
 
