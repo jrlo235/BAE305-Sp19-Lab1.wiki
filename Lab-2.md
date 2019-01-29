@@ -35,6 +35,11 @@ By: Jared Looney
 9. Press the top plate to attach all struts. This may require a little bit of force.
 10. Solder 5 pairs of header pins to the open ports on the power supply stick.
 11. Place the power supply stick on the half breadboard, along with the motor driver, leaving adequate space between them.
+![img_0594](https://user-images.githubusercontent.com/46796759/51944376-e05c2c80-23e9-11e9-9c60-35abe8778a89.JPG)
+12. Stick the half breadboard to the top of the chassis, along with the RedBoard.
+13. Using jumper wires follower the pin out below, making sure to connect all components to the ground rail and 5V rail.
+
+14. The final product should look like the image below. Plug battery case into power supply stick and turn on for testing.
 
 
 **Test Equipment**
