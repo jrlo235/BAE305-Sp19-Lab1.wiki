@@ -21,7 +21,12 @@ By: Jared Looney
 **Assembly Procedures**
 
 1. Attach front and rear motor mounts to each motor. Mount motor assemblies to the bottom portion of chasis.
+![bae305_lab2 1](https://user-images.githubusercontent.com/46796759/51942841-08e22780-23e6-11e9-9c2b-e3f225c37ff5.png)
+2. Attach a wheel to each motor,
+3. Place each line follower sensor on a square peg on the line follower mount.
+4. Place the mount plate on top and connect a jumper wire to each of the 3 pins of the sensor.
 
+5. Attach this line follower assembly to the front, rectangular slot on the bottom piece of the chasis.
 
 **Test Equipment**
 
