@@ -20,6 +20,7 @@ By: Jared Looney
 
 **Assembly Procedures**
 
+1. Attach front and rear motor mounts to each motor. Mount motor assemblies to the bottom portion of chasis.
 
 
 **Test Equipment**
