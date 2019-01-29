@@ -31,6 +31,10 @@ By: Jared Looney
 6. Place all four batteries in the battery case and mount to the bottom of the chassis.
 7. Attach the nub caster to the bottom of the chassis, as well as the four side struts.
 8. Obtain the top chassis plate and pull all wires through. Then align with the side struts.
+![bae305_lab2 3](https://user-images.githubusercontent.com/46796759/51943936-c53ced00-23e8-11e9-987c-1088cb052758.png)
+9. Press the top plate to attach all struts. This may require a little bit of force.
+10. Solder 5 pairs of header pins to the open ports on the power supply stick.
+11. Place the power supply stick on the half breadboard, along with the motor driver, leaving adequate space between them.
 
 
 **Test Equipment**
