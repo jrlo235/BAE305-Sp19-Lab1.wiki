@@ -57,7 +57,21 @@ Also, TinkerCAD was used to familiarize groups with the basics of circuit and co
 
 **Results**
 
+Both the simulated and measured currents and voltages for the first circuit are shown in the table below.
 
+pic
+
+The currents that were measured and simulated for the second circuit are shown below.
+
+pic
+
+The voltages that were measured and simulated for the second circuit are shown in the table below.
+
+pic
+
+The various resistances of the sensor at different output voltages and the maximum current are shown in the table below.
+
+pic 
 
 **Discussion**
 
