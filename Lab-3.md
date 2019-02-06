@@ -45,7 +45,15 @@ Also, TinkerCAD was used to familiarize groups with the basics of circuit and co
 
 **Test Procedures**
 
+1. Run the simulation on the first PartSim circuit. Record the currents and voltages for each component found in the report.
 
+2. Make sure the Fluke is in the DC voltage setting, and place each lead on either side of each component. Record the voltage for each.
+
+3. Make sure the Fluke is in the current setting, break open the circuit at each component, and place the Fluke leads in series. Record each voltage.
+
+4. Repeat steps 1-3 for the second circuit.
+
+5. For the TinkerCAD circuit, locate the analog input dial. Start the simulation and the light should be blinking. If the light blinking changes speed when the dial is rotated, the circuit is correct.
 
 **Results**
 
