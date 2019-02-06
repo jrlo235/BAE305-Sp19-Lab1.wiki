@@ -10,15 +10,34 @@ Also, TinkerCAD was used to familiarize groups with the basics of circuit and co
 
 **Materials**
 
-* 
+* Breadboard
+* Various wires and resistors
+* DC Power Supply
 
 **Assembly Procedures**
 
+1. Create a new project in PartSim and build the following circuit.
 
+picture
+
+2. Create the same circuit using the breadboard with resistors and the DC power supply set at 10V.
+
+3. Create a new project in PartSim and build the following circuit.
+
+picture
+
+4. Create the same circuit using the breadboard with resistors and the DC power supply set at 20V.
+
+picture
+
+5. Create a new project in PartSim and build the following circuit.
+
+picture
 
 **Test Equipment**
 
-* 
+* Fluke digital multimeter
+* Laptop with PartSim
 
 **Test Procedures**
 
