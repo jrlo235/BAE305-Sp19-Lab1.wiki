@@ -18,21 +18,25 @@ Also, TinkerCAD was used to familiarize groups with the basics of circuit and co
 
 1. Create a new project in PartSim and build the following circuit.
 
-picture
+![lab3 1](https://user-images.githubusercontent.com/46796759/52349624-f45ceb00-29f4-11e9-8950-8e0511cf4a28.PNG)
 
 2. Create the same circuit using the breadboard with resistors and the DC power supply set at 10V.
 
 3. Create a new project in PartSim and build the following circuit.
 
-picture
+![lab3 2](https://user-images.githubusercontent.com/46796759/52349632-f757db80-29f4-11e9-9b4d-2c263324c762.PNG)
 
 4. Create the same circuit using the breadboard with resistors and the DC power supply set at 20V.
 
-picture
+![lab3 3](https://user-images.githubusercontent.com/46796759/52349649-0048ad00-29f5-11e9-9a6d-55b41d8c6ff4.JPG)
 
 5. Create a new project in PartSim and build the following circuit.
 
-picture
+![lab3 4](https://user-images.githubusercontent.com/46796759/52349660-0474ca80-29f5-11e9-878c-070207e99f46.PNG)
+
+6. Using TinkerCAD, start a simulation with a Arduino with an analog input. See the image below.
+
+
 
 **Test Equipment**
 
