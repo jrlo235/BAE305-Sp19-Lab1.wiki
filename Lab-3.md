@@ -36,7 +36,7 @@ Also, TinkerCAD was used to familiarize groups with the basics of circuit and co
 
 6. Using TinkerCAD, start a simulation with a Arduino with an analog input. See the image below.
 
-
+![lab3 5](https://user-images.githubusercontent.com/46796759/52350328-54a05c80-29f6-11e9-96c6-f210417ff0a3.PNG)
 
 **Test Equipment**
 
