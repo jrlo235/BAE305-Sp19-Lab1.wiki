@@ -19,16 +19,16 @@ In the lab, three amplifier circuits were constructed and the input and output v
 
 1. Using the op amp pinout, construct a unity gain inverting op amp circuit, as seen in the image below.
 
-pic
-pic
+![bae305_lab4 5](https://user-images.githubusercontent.com/46796759/52667149-17e4d180-2ede-11e9-8787-c0a316d8c6ee.JPG)
+![bae305_lab4 6](https://user-images.githubusercontent.com/46796759/52667156-1b785880-2ede-11e9-85c0-f87166919fe7.JPG)
 
 2. Construct a moderate gain inverting op amp circuit, as seen in the image below.
 
-pic
+![bae305_lab4 7](https://user-images.githubusercontent.com/46796759/52667168-1fa47600-2ede-11e9-8f2b-9f5a731f83b6.JPG)
 
 3. Construct a high gain inverting op amp circuit as seen in the image below.
 
-pic
+![bae305_lab4 8](https://user-images.githubusercontent.com/46796759/52667184-2501c080-2ede-11e9-98a6-818a44bc34b4.JPG)
 
 **Test Equipment**
 
@@ -45,7 +45,7 @@ pic
 
 4. Place the lead of one multimeter to Vi and the lead of the other multimeter to Vo. The setup should look like the image below. Adjust the trim pot and take about 8 points from 0V to the saturation point.
 
-pic
+![bae305_lab4 4](https://user-images.githubusercontent.com/46796759/52667143-13201d80-2ede-11e9-84d7-66eeefc79c75.JPG)
 
 5. Repeat steps 1-4 with the other two circuits.
 
@@ -67,4 +67,6 @@ The graph of Vo vs. Vi for the third circuit are shown below.
 
 **Discussion**
 
-Q1: 
+Q1: The expected gain for the first circuit is 1. The results represented this closely. There was slight error due to the intruments. The expected gain for the second circuit is 40.2. The results did not seem to match this, most likely due to the upstream resistor that was added. The expected gain for the third circuit is 1500. The results for this circuit do not really match that closely, likely due to the upstream resistor.
+
+Q2: 
