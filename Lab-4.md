@@ -55,15 +55,15 @@ pic
 
 The graph of Vo vs. Vi for the first circuit are shown below.
 
-pic
+![bae305_lab4 1](https://user-images.githubusercontent.com/46796759/52666766-24b4f580-2edd-11e9-9f9d-c47c61c8a1bd.JPG)
 
 The graph of Vo vs. Vi for the second circuit are shown below.
 
-pic
+![bae305_lab4 2](https://user-images.githubusercontent.com/46796759/52666774-27afe600-2edd-11e9-82c2-53d0fbd22acf.JPG)
 
 The graph of Vo vs. Vi for the third circuit are shown below.
 
-pic
+![bae305_lab4 3](https://user-images.githubusercontent.com/46796759/52666777-2aaad680-2edd-11e9-8b54-abaafab19635.JPG)
 
 **Discussion**
 
