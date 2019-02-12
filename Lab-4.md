@@ -69,4 +69,10 @@ The graph of Vo vs. Vi for the third circuit are shown below.
 
 Q1: The expected gain for the first circuit is 1. The results represented this closely. There was slight error due to the intruments. The expected gain for the second circuit is 40.2. The results did not seem to match this, most likely due to the upstream resistor that was added. The expected gain for the third circuit is 1500. The results for this circuit do not really match that closely, likely due to the upstream resistor.
 
-Q2: 
+Q2: No matter what the gain, the output voltage never exceeded 15V. This is because that's the maximum that the DC power source allows. Also, the op amps can only handle a certain amount of voltage before it is damaged.
+
+Q3: The LM741 op amps are symmetric, as long as the voltages supplied to it are symmetric.
+
+Q4: The differentiating and integrating op amps performed as expected. For example, a sine wave was differentiated to an offset cosine wave in both cases. They did have their limits however. There are certain frequency ranges where they can't perform.
+
+Overall, the lab familiarized groups with op amps and their functions. It was also clear what their limitations can be. These principles can be applied to future labs and projects.
