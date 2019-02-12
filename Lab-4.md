@@ -53,7 +53,17 @@ pic
 
 **Results**
 
+The graph of Vo vs. Vi for the first circuit are shown below.
 
+pic
+
+The graph of Vo vs. Vi for the second circuit are shown below.
+
+pic
+
+The graph of Vo vs. Vi for the third circuit are shown below.
+
+pic
 
 **Discussion**
 
