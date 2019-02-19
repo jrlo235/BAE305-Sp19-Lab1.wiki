@@ -11,7 +11,7 @@ To do this, we went through a few tutorials that gave sample circuits and the co
 **Materials**
 
 * RedBoard
-* Various resistors, potentiometers, LEDs, and wires
+* Various resistors, potentiometers, and wires
 * Breadboard
 * Laptop with Arduino software
 
@@ -19,17 +19,37 @@ To do this, we went through a few tutorials that gave sample circuits and the co
 
 1. Connect the Redboard to the laptop and run the Arduino program.
 
-2. Build the following circuit on the breadboard and connect it to the RedBoard as shown.
+2. Build the following circuit 1 on the breadboard and connect it to the RedBoard as shown.
+
 pic
-3. Upload the sample Blink code to the device and observe.
+
+3. Build the following circuit 2 on the breadboard and connect it to the RedBoard as shown.
+
+pic
+
+4. Build the following circuit 3 on the breadboard and connect it to the RedBoard as shown.
+
+pic
+
+5. Build the following circuit 3 on the breadboard and connect it to the RedBoard as shown.
+
+pic
 
 **Test Equipment**
 
-* 
+* LED
+* Button press
+* Arduino program
 
 **Test Procedures**
 
-1. 
+1. Connect circuit 1 to the RedBoard and upload the Blink sample code to the device. Observe the LED blinking.
+
+2. Connect circuit 2 to the RedBoard and upload the AnalogReadSerial sample code. Using the serial window, observe the values change as the potentiometer is adjusted.
+
+3. Modify this code by first making it display volts, then have it read channel A1, anf finally use two potentiometers and read A1 and A0.
+
+4. 
 
 **Results**
 
