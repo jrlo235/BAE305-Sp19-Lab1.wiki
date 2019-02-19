@@ -31,7 +31,7 @@ pic
 
 pic
 
-5. Build the following circuit 3 on the breadboard and connect it to the RedBoard as shown.
+5. Build the following circuit 4 on the breadboard and connect it to the RedBoard as shown.
 
 pic
 
@@ -47,13 +47,19 @@ pic
 
 2. Connect circuit 2 to the RedBoard and upload the AnalogReadSerial sample code. Using the serial window, observe the values change as the potentiometer is adjusted.
 
-3. Modify this code by first making it display volts, then have it read channel A1, anf finally use two potentiometers and read A1 and A0.
+3. Modify this code by first making it display volts, then have it read channel A1, and finally use two potentiometers and read A1 and A0.
 
-4. 
+4. Connect circuit 3 to the RedBoard and upload the DigitalReadSerial sample code. Demonstrate that the program is wokring by pressing the button.
+
+5. Modify the code in the program to control an LED. The circuit should resemble the image below.
+
+pic
+
+6. Connect circuit 4 to the RedBoard and upload the AnalogInOutSerial code and demonstrate operation.
 
 **Results**
 
-
+No data was collected for this lab.
 
 **Discussion**
 
