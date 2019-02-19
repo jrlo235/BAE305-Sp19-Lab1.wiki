@@ -61,6 +61,16 @@ pic
 
 No data was collected for this lab.
 
+For the circuit 1 using Blink, operation was simply a blinking LED. For circuit 2, the program first displayed the A/D values when the potentiometer was changed. Once modified it gave the voltage. For circuit 3, the program displayed a one when the button was pushed and a zero when it wasn't. When modified, the LED lit up when the button was pushed. For circuit 4, the LED was brightened or dimmed by the potentiometer and the value was printed.
+
 **Discussion**
 
-Q1: 
+The declaration section lay out all the variables that will be used in the setup and the loop sections. An initial value is given to the variables. The setup section contains statements that are the foundation for the loops to come. The setup statements are only executed once and void previous setups. The loop section contains statements that are repeated continuously until stopped, such as "if" and "for."
+
+The modifications made to the AnalogReadSerial code included making the output a decimal instead of an integer. We also had to divide to get from A/D count to voltage. To modify the code to read a different port required simply changing the variable to A1 from A0. A snippet of the code is shown below with the changes highlighted.
+
+pic
+
+To modify the DigitalReadSerial program to control an LED, an "if" statement was needed. It was added that if the button read "HIGH," the LED was lit up and vice versa. A snippet of the code with the changes highlighted is shown below. 
+
+pic
