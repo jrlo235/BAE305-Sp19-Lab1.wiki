@@ -66,7 +66,7 @@ In this lab, we took a deeper look at actuators and their functions. We also loo
 14. Modify the code to make the robot drive straight for 5 feet and stop when it drives over a piece of electrical tape.
  This is done by adding a conditional statement and an input from the sensors. If they output a certain voltage, the PWM setting of both motors are changed to zero. An example of the code is below.
 
-
+![bae305_lab6 7](https://user-images.githubusercontent.com/46796759/53447077-6caa4100-39e2-11e9-9f78-1bdfba615e7f.JPG)
 
 **Results**
 
