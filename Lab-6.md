@@ -42,40 +42,41 @@ In this lab, we took a deeper look at actuators and their functions. We also loo
 
 8. Create an Arduino code that will read the output voltage from each sensor and display it. Below is an example of the code used to do so. Repeat the tests from steps 1-6.
 
-pic
+![bae305_lab6 0](https://user-images.githubusercontent.com/46796759/53445894-99a92480-39df-11e9-80cb-373329fa91e8.JPG)
+
 
 9. Modify this code to output an X if the sensor is over tape and an O if not. Below is an example of the modification.
 
-pic
+![bae305_lab6 1](https://user-images.githubusercontent.com/46796759/53445890-96ae3400-39df-11e9-9135-84343413d005.JPG)
 
 10. Create a code that will move the robot forward at a slow, medium and high speed. This can be done by adjusting the PWM setting on each motor, making sure they are the same. The max setting is 255, which is high speed. Medium is 200 and slow is 125. Below is an example of the code for this function.
 
-pic
+![bae305_lab6 4](https://user-images.githubusercontent.com/46796759/53445863-8a29db80-39df-11e9-8a77-5c3ef683f90a.JPG)
 
 11. Record the time it takes for the robot to travel 10ft at each speed.
 
-12. Modify the code to have the robot turn different directio and go in reverse. The turning is done by setting the PWN of each motor to a different value. Below is an example of the modification.
+12. Modify the code to have the robot turn different direction and go in reverse. The turning is done by setting the PWN of each motor to a different value. Below is an example of the modification.
 
-pic
+![bae305_lab6 6](https://user-images.githubusercontent.com/46796759/53445842-81390a00-39df-11e9-959e-ac1b4a99f5fc.JPG)
 
 13. Modify the code to make the robot travel 10ft, stop, then travel backward 10 ft. This is done by using the times recorded in the 10ft forward test. Add a delay to the code for the time it took, then swtich the HIGH and LOW settings. An example is below.
 
-pic
+![bae305_lab6 5](https://user-images.githubusercontent.com/46796759/53445853-85652780-39df-11e9-81b5-14e1c95959c9.JPG)
 
 14. Modify the code to make the robot drive straight for 5 feet and stop when it drives over a piece of electrical tape.
  This is done by adding a conditional statement and an input from the sensors. If they output a certain voltage, the PWM setting of both motors are changed to zero. An example of the code is below.
 
-pic
+
 
 **Results**
 
 Below are the results from the Fluke multimeter reading the various sensor outputs.
 
-pic
+![bae305_lab6 2](https://user-images.githubusercontent.com/46796759/53445878-9150e980-39df-11e9-98c1-d07969d3b7e5.JPG)
 
 Below are the times it took for the robot to travel 10ft at each speed.
 
-pic
+![bae305_lab6 3](https://user-images.githubusercontent.com/46796759/53445870-8e55f900-39df-11e9-84ff-b19976cc77cb.JPG)
 
 **Discussion**
 
