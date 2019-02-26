@@ -48,7 +48,7 @@ pic
 
 pic
 
-10. Create a code that will move the robot forward at a slow, medium and high speed. This can be done by adjusting the PWM setting on each motor, making sure they are the same. The max setting is 255. Below is an example of the code for this function.
+10. Create a code that will move the robot forward at a slow, medium and high speed. This can be done by adjusting the PWM setting on each motor, making sure they are the same. The max setting is 255, which is high speed. Medium is 200 and slow is 125. Below is an example of the code for this function.
 
 pic
 
