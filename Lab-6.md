@@ -69,7 +69,18 @@ pic
 
 **Results**
 
+Below are the results from the Fluke multimeter reading the various sensor outputs.
 
+pic
+
+Below are the times it took for the robot to travel 10ft at each speed.
+
+pic
 
 **Discussion**
 
+Q1: The cutoff value we used to distinguish between tape and no tape is 4.3V. We were consistently reading 4.79V on the tape and 3.86V on the tile. The 4.3V value was in the middle.
+
+Q2: The minimum setting on the PWM for both motors was 125. Anything less and the robot just didn't have enough power to move.
+
+Overall, the lab demonstrated the functions of the Arduino and how it can relate to the H-bridge and actuators. Controlling the wheels separately allows for turning, reverse and moving forward. The main idea is setting the right pins as outputs and the right pins as inputs. From there you can read information coming in and decide what to send out to the motors. Some difficulties include knowing the exact phrases need in the program, as well as making sure all the pins stay connected during the testing process. This logic can be applied to other projects in the future.
