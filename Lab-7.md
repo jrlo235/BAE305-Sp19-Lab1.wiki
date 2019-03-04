@@ -49,7 +49,7 @@ The full code for this lab is shown below.
 
 Our robot was able to follow the course multiple times.
 
-pic
+![bae305_lab7 7](https://user-images.githubusercontent.com/46796759/53766385-ae366280-3ea0-11e9-929a-b0f8adf86e7d.jpg)
 
 There was no other data collected for this lab
 
