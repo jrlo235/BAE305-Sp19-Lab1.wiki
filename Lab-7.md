@@ -17,13 +17,20 @@ In this lab, we learned more about sensors and their outputs, specifically the l
 
 2. Connect Arduino on the RedBot to the laptop and open the Arduino program. The lights on the board should light up.
 
-3. Modify the code used in the previous lab that made the robot move forward. The first step is to make the robot follow a black line. An example of the code used to do this is shown below.
+3. Modify the code used in the previous lab that made the robot move forward. The first step is to make the robot follow a black line. An example of the initialization, setup and if statement used to do this is shown below.
 
-pic
+![bae305_lab7 1](https://user-images.githubusercontent.com/46796759/53765911-56e3c280-3e9f-11e9-87ea-4e132e57b7b6.JPG)
+
+![bae305_lab7 2](https://user-images.githubusercontent.com/46796759/53765919-5a774980-3e9f-11e9-8672-d36f511c7fa4.JPG)
 
 4. Next, command the robot to turn 180 degrees when it senses the end of the line. It will then continue forward. An example of the code used to do this is shown below.
 
-pic
+![bae305_lab7 3](https://user-images.githubusercontent.com/46796759/53765923-5fd49400-3e9f-11e9-8789-24be2bf92312.JPG)
+
+The full code for this lab is shown below.
+
+![bae305_lab7 4](https://user-images.githubusercontent.com/46796759/53765928-63681b00-3e9f-11e9-986a-9bff22a9e128.JPG)
+![bae305_lab7 5](https://user-images.githubusercontent.com/46796759/53765935-66fba200-3e9f-11e9-9cbd-357a42709eae.JPG)
 
 **Test Equipment**
 
@@ -34,7 +41,7 @@ pic
 
 1. Place the black tape on the white tile floor in the pattern shown below.
 
-pic
+![bae305_lab7 6](https://user-images.githubusercontent.com/46796759/53765941-69f69280-3e9f-11e9-9405-1fcbc420c35d.jpg)
 
 2. Upload the code to the Redbot and place it on the course. The robot should follow the path, turn around, and do it another two times.
 
