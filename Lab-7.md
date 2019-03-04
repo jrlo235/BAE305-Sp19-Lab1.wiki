@@ -32,22 +32,28 @@ pic
 
 **Test Procedures**
 
-1. 
+1. Place the black tape on the white tile floor in the pattern shown below.
+
+pic
+
+2. Upload the code to the Redbot and place it on the course. The robot should follow the path, turn around, and do it another two times.
 
 **Results**
 
-Below are the results from the Fluke multimeter reading the various sensor outputs.
+Our robot was able to follow the course multiple times.
 
-![bae305_lab6 2](https://user-images.githubusercontent.com/46796759/53445878-9150e980-39df-11e9-98c1-d07969d3b7e5.JPG)
+pic
 
-Below are the times it took for the robot to travel 10ft at each speed.
-
-![bae305_lab6 3](https://user-images.githubusercontent.com/46796759/53445870-8e55f900-39df-11e9-84ff-b19976cc77cb.JPG)
+There was no other data collected for this lab
 
 **Discussion**
 
-Q1: The cutoff value we used to distinguish between tape and no tape is 4.3V. We were consistently reading 4.79V on the tape and 3.86V on the tile. The 4.3V value was in the middle.
+In order to develop the code, we first checked the sensor output values in the serial window. Once we knew the range for on tape and off tape, we could set our "if" statements to that. Our first if statement was set to make the robot turn 180 degrees by making each motor turn a separate direction if both sensors sensed the end line. There was a delay on this command that lasted the amount of time needed to make the turn.
 
-Q2: The minimum setting on the PWM for both motors was 125. Anything less and the robot just didn't have enough power to move.
+Our next "else if" statement controlled the left sensor by making the left motor stop if the line was sensed. The same method was applied to our right sensor and motor.
 
-Overall, the lab demonstrated the functions of the Arduino and how it can relate to the H-bridge and actuators. Controlling the wheels separately allows for turning, reverse and moving forward. The main idea is setting the right pins as outputs and the right pins as inputs. From there you can read information coming in and decide what to send out to the motors. Some difficulties include knowing the exact phrases need in the program, as well as making sure all the pins stay connected during the testing process. This logic can be applied to other projects in the future.
+The final "else" statement just made the motors both go forward at the same speed. This would be for the straight line conditions.
+
+Difficulties in the coding process were in the order of the if statements. If the wrong statement lead out, the rest wouldnt have a chance to perform. Another difficulty was finding the right delay time to keep the robot spinning. If it was too much, the robot wouldnt be able to find the line again.
+
+Overall, the lab was very useful for demonstrating practical applications for sensor/microcontroller setups. It was interesting to see how feedback can be used to control other operations. Also, the troubleshooting needed for this work is a very valuable skill. 
