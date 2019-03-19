@@ -21,23 +21,23 @@ In this lab, transistor functions and uses were discussed. It was demonstrated h
 
 1. Build Circuit 1 as shown below.
 
-pic
+![bae305_lab8 1](https://user-images.githubusercontent.com/46796759/54640538-6c8fe500-4a66-11e9-81b0-dd50fd3da835.jpg)
 
 2. Build Circuit 2 as shown below.
 
-pic
+![bae305_lab8 2](https://user-images.githubusercontent.com/46796759/54640542-70bc0280-4a66-11e9-9299-b78d7fe91ad9.jpg)
 
 3. Build Circuit 3 as shown below.
 
-pic
+![bae305_lab8 3](https://user-images.githubusercontent.com/46796759/54640553-74e82000-4a66-11e9-9f4d-4b08c0fb2682.jpg)
 
 4. Build Circuit 4 as shown below.
 
-pic
+![bae305_lab8 4](https://user-images.githubusercontent.com/46796759/54640558-7ade0100-4a66-11e9-9f57-6349e1b9d13e.jpg)
 
 5. Build Circuit 5 as shown below.
 
-pic
+![bae305_lab8 5](https://user-images.githubusercontent.com/46796759/54640575-803b4b80-4a66-11e9-9d04-2be2f5e19cdc.jpg)
 
 **Test Equipment**
 
@@ -53,7 +53,7 @@ pic
 3. Write an Arduino code to control the fan so that its off for 10s, ramps up for 30s, full speed for 10s, ramps down for 30s, and repeats. The necessary code and circuit setup are shown below.
 
 pic
-pic
+![bae305_lab8 6](https://user-images.githubusercontent.com/46796759/54640581-84676900-4a66-11e9-8ed1-d46bad82729b.JPG)
 
 4. Measure the actual resistor values with the multimeter for each resistor used. Use these actual values in the current calculations.
 
@@ -61,25 +61,29 @@ pic
 
 The actual resistor values are shown below.
 
-pic
+![bae305_lab8 7](https://user-images.githubusercontent.com/46796759/54640588-8a5d4a00-4a66-11e9-8463-09dcf6c621fe.JPG)
 
 The results for Circuit 1 are shown below.
 
-pic
+![bae305_lab8 8](https://user-images.githubusercontent.com/46796759/54640605-921cee80-4a66-11e9-91f3-f5b09610fd75.JPG)
 
 The results for Circuit 2 are shown below.
 
-pic
+![bae305_lab8 9](https://user-images.githubusercontent.com/46796759/54640619-977a3900-4a66-11e9-849d-dc7c6ec7cd98.JPG)
 
 The results for Circuit 3 are shown below.
 
-pic
+![bae305_lab8 10](https://user-images.githubusercontent.com/46796759/54640627-9cd78380-4a66-11e9-8c22-f21d36878296.JPG)
+
+![bae305_lab8 11](https://user-images.githubusercontent.com/46796759/54640640-a52fbe80-4a66-11e9-9cff-d419511caddb.JPG)
 
 The results for Circuit 4 are shown below.
 
-pic
+![bae305_lab8 12](https://user-images.githubusercontent.com/46796759/54640646-a9f47280-4a66-11e9-98d5-fd7cc6a1e926.JPG)
 
 The results for Circuit 5 are shown below.
+
+pic
 
 pic
 
