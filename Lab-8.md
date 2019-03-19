@@ -86,6 +86,13 @@ pic
 **Discussion**
 
 Q1:
+
 Q2:
+
+Q3:
+
+Q4:
+
+Q5:
 
 Overall, we learned the functionality of transistors in circuits. They can be used as control devices and in times when larger power is required downstream. They also pair well with microcontrollers for operating devices like motors. This information will be useful in our design project. Some challenges can be making sure the components are wired up properly and knowing exactly where to take measurements, but these can easily be overcome.
