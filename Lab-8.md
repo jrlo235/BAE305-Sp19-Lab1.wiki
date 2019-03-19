@@ -83,9 +83,9 @@ The results for Circuit 4 are shown below.
 
 The results for Circuit 5 are shown below.
 
-pic
+![bae305_lab8 13](https://user-images.githubusercontent.com/46796759/54642622-76681700-4a6b-11e9-8516-6a545d0c43c4.JPG)
 
-pic
+![bae305_lab8 14](https://user-images.githubusercontent.com/46796759/54642628-7a943480-4a6b-11e9-8fe1-61ea988fe059.JPG)
 
 **Discussion**
 
