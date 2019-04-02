@@ -16,7 +16,7 @@ In this lab, we looked into an easy method for creating apps to be used on an An
 
 2. In the Designer tab, add the following components in the following order: Label, Button, Label, Button, SpeechRecognizer, YandexTranslate, TextToSpeech.
 
-3. Change the text in the first label to "To be translated," the text in the first button to "Click to translate," the text in the second label to "Translated," and the text in the second button to "Click to pronounce." See the image below.
+3. Change the text in the first label to "To be translated," the text in the first button to "Click to translate," the text in the second label to "Translated," and the text in the second button to "Click to pronounce." The .aia file is located in the code section comments. See the image below.
 
 pic
 
@@ -52,3 +52,4 @@ pic
 
 **Discussion**
 
+Overall, this lab gave us a good look at how simple app development can be with tools like App Inventor. Our translator app was fairly easy to program and when tested, it performed as expected. There were a few challenges such as determining which order components should go in and which block statements to use. These issue were solved quickly with trial and error.
