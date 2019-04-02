@@ -18,7 +18,7 @@ In this lab, we looked into an easy method for creating apps to be used on an An
 
 3. Change the text in the first label to "To be translated," the text in the first button to "Click to translate," the text in the second label to "Translated," and the text in the second button to "Click to pronounce." The .aia file is located in the code section comments. See the image below.
 
-pic
+![bae305_lab10 1](https://user-images.githubusercontent.com/46796759/55427677-8137a700-5555-11e9-8991-4e374548653d.JPG)
 
 4. Go to the Blocks tab and add a when statement for the first button that call the speech recognizer when pushed.
 
@@ -28,7 +28,7 @@ pic
 
 7. The finished program should look like the image below.
 
-pic
+![bae305_lab10 2](https://user-images.githubusercontent.com/46796759/55427675-8137a700-5555-11e9-8fbc-6a2577d84501.JPG)
 
 **Test Equipment**
 
