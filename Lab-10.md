@@ -48,7 +48,7 @@ In this lab, we looked into an easy method for creating apps to be used on an An
 
 The app displayed the spoken phrases as text on the screen. When translated, the Spanish phrase as displayed as text as well. When the pronounce button was clicked, the Spanish phrase was spoken on the phone speaker. See the image below for an example.
 
-pic
+![8d825387db6448948b7c08cf2d4f13da](https://user-images.githubusercontent.com/46796759/55584597-90079080-56f2-11e9-9f87-d784d39c62d8.png)
 
 **Discussion**
 
