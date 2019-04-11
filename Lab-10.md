@@ -1,5 +1,5 @@
 ### **Lab 10 - Android Programming**
-By: Jared Looney
+By: Jared Looney & Jimmy Morelli
 ***
 
 **Summary**
