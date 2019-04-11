@@ -1,5 +1,5 @@
 ### **Lab 8 - Transistors and Transistor Switches**
-By: Jared Looney
+By: Jared Looney & Jimmy Morelli
 ***
 
 **Summary**
