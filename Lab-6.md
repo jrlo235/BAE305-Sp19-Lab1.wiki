@@ -1,5 +1,5 @@
 ### **Lab 6 - Simple Robot Sensing and Movement**
-By: Jared Looney
+By: Jared Looney & Jimmy Morelli
 ***
 
 **Summary**
