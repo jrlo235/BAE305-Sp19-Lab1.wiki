@@ -1,5 +1,5 @@
 ### **Lab 7 - Sensors and Feedback Control**
-By: Jared Looney
+By: Jared Looney & Jimmy Morelli
 ***
 
 **Summary**
